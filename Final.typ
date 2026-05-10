@@ -5,7 +5,7 @@
 )
 #set text(size: 12pt)
 #show heading.where(level: 1): set text(size: 18pt, tracking: 2pt, weight: 700)
-#show heading.where(level: 1): set par(leading: 0.3em)
+#show emph: set text(size: 10pt)
 
 // DATA INPUT FROM CSC FILE
 
@@ -22,10 +22,10 @@
   radius: 8mm,
 )[
   #align(center)[
-    #text(size: 14pt, weight: 700)[#title]
+    #text()[= #title]
     #line(length: 80%, stroke: 1mm)
 
-    #v(3mm)
+    #v(2mm)
 
     #emph(desc)
   ]
